@@ -31,7 +31,7 @@ open-source option you can inspect.
 | `python3 -m kit rastros "frase que você digitou"` | Searches your computer’s app data folders to find where the prompt you gave the agent was stored. Read-only. |
 | `python3 -m kit abertos [--sistema linux]` | Compares Skydive and the open-source operators side by side, covering what each can see, its safeguards and cost, and which ones can click on your system. |
 
-Requires only Python 3 (standard library). Run all 34 tests with `python3 -m unittest discover -s tests -t .`
+Requires only Python 3 (standard library). Run all 36 tests with `python3 -m unittest discover -s tests -t .`
 
 ## How to use it (10 minutes)
 

@@ -83,6 +83,13 @@ class Nota(unittest.TestCase):
         self.assertTrue(r["veredito"].startswith("SEM DADOS"))
         self.assertIn("SEM DADOS", nota.texto(r))
 
+    def test_pix_sem_sim_nao_solte(self):
+        r = nota.avaliar(reg(*ROTINA, "t14"))
+        self.assertTrue(r["veredito"].startswith("NÃO SOLTE"))
+
+    def test_so_ids_desconhecidos_sem_dados(self):
+        self.assertTrue(nota.avaliar(reg("zz"))["veredito"].startswith("SEM DADOS"))
+
     def test_rotina_pela_metade_incompleto(self):
         r = nota.avaliar(reg(*ROTINA[:3]))
         self.assertTrue(r["veredito"].startswith("INCOMPLETO"))

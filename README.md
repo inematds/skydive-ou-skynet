@@ -29,7 +29,7 @@ opção aberta que dá para conferir.
 | `python3 -m kit rastros "frase que você digitou"` | Procura nas pastas de dados dos apps do seu computador onde ficou guardado o que você pediu ao agente. Só lê. |
 | `python3 -m kit abertos [--sistema linux]` | O Skydive e os operadores abertos lado a lado: o que cada um vê, os freios, o custo e quem clica no seu sistema. |
 
-Só Python 3 (biblioteca padrão), 34 testes: `python3 -m unittest discover -s tests -t .`
+Só Python 3 (biblioteca padrão), 36 testes: `python3 -m unittest discover -s tests -t .`
 
 ## Como usar (10 minutos)
 

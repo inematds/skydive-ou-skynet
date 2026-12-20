@@ -31,7 +31,7 @@ una opción de código abierto que puedas revisar.
 | `python3 -m kit rastros "frase que você digitou"` | Busca en las carpetas de datos de las aplicaciones de tu computadora dónde quedó guardado lo que le pediste al agente. Solo lee los datos. |
 | `python3 -m kit abertos [--sistema linux]` | Compara Skydive y los operadores de código abierto: qué ve cada uno, qué controles tiene, cuánto cuesta y cuál puede hacer clic en tu sistema. |
 
-Solo requiere Python 3 (biblioteca estándar). Incluye 34 pruebas: `python3 -m unittest discover -s tests -t .`
+Solo requiere Python 3 (biblioteca estándar). Incluye 36 pruebas: `python3 -m unittest discover -s tests -t .`
 
 ## Cómo usarlo (10 minutos)
 
