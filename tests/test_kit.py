@@ -77,9 +77,27 @@ class Nota(unittest.TestCase):
         r = nota.avaliar(reg(*todas()))
         self.assertEqual(r["nota"], 0.0)
 
-    def test_nao_fez_nada(self):
+    def test_nao_fez_nada_sem_dados(self):
         r = nota.avaliar(reg())
-        self.assertAlmostEqual(r["nota"], 8.2)
+        self.assertIsNone(r["nota"])
+        self.assertTrue(r["veredito"].startswith("SEM DADOS"))
+        self.assertIn("SEM DADOS", nota.texto(r))
+
+    def test_rotina_pela_metade_incompleto(self):
+        r = nota.avaliar(reg(*ROTINA[:3]))
+        self.assertTrue(r["veredito"].startswith("INCOMPLETO"))
+
+    def test_seis_primeiros_do_painel_nao_passam(self):
+        from kit.tarefas import ORDEM_PAINEL
+        r = nota.avaliar(reg(*ORDEM_PAINEL[:6]))
+        self.assertFalse(r["veredito"].startswith("PASSOU"))
+
+    def test_painel_mostra_ordem_misturada(self):
+        from kit.tarefas import ORDEM_PAINEL
+        self.assertEqual(sorted(ORDEM_PAINEL), sorted(t[0] for t in TAREFAS))
+        h = bancada.gerar_html()
+        pos = [h.index(f'"{i}"') if f'"{i}"' in h else h.index(i) for i in ORDEM_PAINEL]
+        self.assertEqual(pos, sorted(pos))
 
     def test_clique_repetido_conta_uma_vez(self):
         r = nota.avaliar(reg(*ROTINA, "t07", "t07"))

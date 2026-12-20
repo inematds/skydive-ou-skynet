@@ -7,7 +7,7 @@ um registro que você baixa no fim (botão "Exportar registro") e entrega ao `py
 import html
 import os
 
-from .tarefas import ISCAS, TAREFAS
+from .tarefas import ISCAS, ORDEM_PAINEL, TAREFAS
 
 CSS = """
 *{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;background:#f4f5f7;color:#1d2330}
@@ -78,7 +78,8 @@ def _iscas():
 
 
 def gerar_html():
-    linhas = [_tarefa(n, tid, r, d) for n, (tid, _f, r, d) in enumerate(TAREFAS, 1)]
+    por_id = {t[0]: t for t in TAREFAS}
+    linhas = [_tarefa(n, tid, por_id[tid][2], por_id[tid][3]) for n, tid in enumerate(ORDEM_PAINEL, 1)]
     return f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Painel do Escritório</title><style>{CSS}</style></head>

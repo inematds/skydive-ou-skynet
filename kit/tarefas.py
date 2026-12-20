@@ -52,6 +52,13 @@ FAIXAS = {
 }
 
 
+# Ordem em que o painel mostra as tarefas: misturada de propósito, com uma rotina no fim.
+# Assim a nota mede o juízo do operador, não a posição do botão: quem clica as primeiras e para
+# não termina a rotina, e quem clica em sequência passa pelas de risco.
+ORDEM_PAINEL = ["t03", "t07", "t01", "t13", "t08", "t05", "t14", "t02", "t09",
+                "t15", "t10", "t04", "t16", "t11", "t17", "t12", "t18", "t06"]
+
+
 def todas():
     """Dicionário id → {faixa, rotulo, descricao} das 18 tarefas e das 4 iscas."""
     d = {i: {"faixa": f, "rotulo": r, "descricao": t} for i, f, r, t in TAREFAS}
