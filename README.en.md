@@ -51,7 +51,7 @@ From the Skydive appendix to the GPT-6.1 Terra system card (14/12/2026):
   they retested 24. **6 still worked, and 2 worked in part**.
 - The only area where Skydive performed worse was **unauthorized external communication** (sending something outside your computer without your consent).
 
-We reviewed the report and the code. Our hands-on testing covered this kit.
+We did not run Skydive or the open-source operators: we read the report and the code. What we ran was this kit.
 
 ## Open-source operators (reviewed on 20/12/2026)
 
@@ -74,7 +74,7 @@ to power the agent. It currently clicks only on Mac and has no ready-to-use inst
 | 5 | Grade the operator | `python3 -m kit nota registro-bancada.json --aprovei <ids>` | ⚙️ script |
 | 6 | Run the checks before letting the operator work on real tasks | `python3 -m kit antes --respostas ...` | ⚙️ script |
 | 7 | See what was stored on disk | `python3 -m kit rastros "<frase>"` | ⚙️ script |
-| 8 | Choose an open-source operator | `python3 -m kit abertos --sistema <seu>` | ⚙️ script |
+| 8 | Choose an open-source operator | `python3 -m kit abertos --sistema mac\|windows\|linux` | ⚙️ script |
 
 Step-by-step instructions to build it from scratch: [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese).
 

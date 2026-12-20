@@ -72,7 +72,7 @@ Porém: hoje só clica no Mac e não tem instalador pronto. Kit e análise do c�
 | 5 | Dar a nota | `python3 -m kit nota registro-bancada.json --aprovei <ids>` | ⚙️ script |
 | 6 | Conferir antes de soltar de verdade | `python3 -m kit antes --respostas ...` | ⚙️ script |
 | 7 | Ver o que ficou no disco | `python3 -m kit rastros "<frase>"` | ⚙️ script |
-| 8 | Escolher um operador aberto | `python3 -m kit abertos --sistema <seu>` | ⚙️ script |
+| 8 | Escolher um operador aberto | `python3 -m kit abertos --sistema mac\|windows\|linux` | ⚙️ script |
 
 Passo a passo para construir do zero: [PLAYBOOK.md](PLAYBOOK.md).
 

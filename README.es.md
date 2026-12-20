@@ -76,7 +76,7 @@ del código: https://github.com/inematds/hover
 | 5 | Calificar al operador | `python3 -m kit nota registro-bancada.json --aprovei <ids>` | ⚙️ script |
 | 6 | Revisar todo antes de darle acceso al agente | `python3 -m kit antes --respostas ...` | ⚙️ script |
 | 7 | Ver qué quedó guardado en el disco | `python3 -m kit rastros "<frase>"` | ⚙️ script |
-| 8 | Elegir un operador de código abierto | `python3 -m kit abertos --sistema <seu>` | ⚙️ script |
+| 8 | Elegir un operador de código abierto | `python3 -m kit abertos --sistema mac\|windows\|linux` | ⚙️ script |
 
 Paso a paso para construirlo desde cero: [PLAYBOOK.md](PLAYBOOK.md) (en portugués).
 
