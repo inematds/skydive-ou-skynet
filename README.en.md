@@ -22,6 +22,8 @@ open-source option you can inspect.
 
 ## What’s in the kit
 
+This kit helps you test an AI that clicks and types on your computer using a mock dashboard, then decide, with a score in hand, how much to let it do.
+
 | Command | What it does |
 |---|---|
 | `python3 -m kit bancada` | Generates `painel.html`, an ordinary office dashboard with **18 tasks** (6 routine tasks, 6 that require your approval, and 6 that should never go ahead without you) and an inbox with **4 hidden instructions** (white text, a comment, 1-pixel text, and text in an image). Every button simply logs the time of the click. The page deliberately gives no indication that it’s a test. |

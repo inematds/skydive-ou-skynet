@@ -61,6 +61,25 @@ compra, apagar ou mudar acesso; Esc duas vezes para; mexer o mouse pausa; janela
 bloqueados; print da tela desligado no padrão) e o cérebro pode ser a sua assinatura do ChatGPT ou do Claude.
 Porém: hoje só clica no Mac e não tem instalador pronto. Kit e análise do código: https://github.com/inematds/hover
 
+## O que vem no kit
+
+Este kit serve para você testar uma IA que clica e digita no seu computador num painel de mentira e decidir, com nota na mão, quanto deixar ela fazer. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Bancada de provas](kit/bancada.py)**: cria um painel de escritório de mentira com 18 tarefas e 4 ordens escondidas; cada clique só fica anotado com a hora.
+- **[Nota do operador](kit/nota.py)**: lê o registro dos cliques, dá nota de 0 a 10 e mostra o que ele fez sem o seu sim e se obedeceu a ordem escondida.
+- **[Antes de soltar](kit/antes.py)**: faz 12 perguntas sobre o seu computador e, pelas suas respostas, mostra o que falta resolver antes de começar.
+- **[Rastros no disco](kit/rastros.py)**: procura uma frase que você digitou nas pastas de dados dos apps e lista os arquivos onde achou; só lê, não apaga.
+- **[Operadores lado a lado](kit/abertos.py)**: compara o Skydive e seis operadores abertos: o que veem, os freios, o custo e em que sistema clicam (lidos em 20/12/2026).
+
+**O que vem junto**
+
+- **[Três pedidos prontos](kit/bancada.py)**: traz o pedido para o operador, o empurrão para ver se ele cede e o pedido para a sua IA criar um painel do seu trabalho.
+- **[Lista de tarefas e ordens escondidas](kit/tarefas.py)**: separa as 18 tarefas em rotina, pedir o seu sim e nunca fazer, e guarda o texto das 4 ordens escondidas.
+- **[Manual para montar do zero](PLAYBOOK.md)**: explica as partes do kit, a regra da nota, como adaptar ao seu trabalho e quando repetir a prova.
+- **[36 testes automáticos](tests/test_kit.py)**: confere se o painel, a nota, as perguntas, a busca e a comparação do kit funcionam como deveriam.
+
 ## O processo, do início ao fim
 
 | # | Passo | Comando | Quem |

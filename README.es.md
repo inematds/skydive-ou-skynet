@@ -22,6 +22,8 @@ una opción de código abierto que puedas revisar.
 
 ## Qué incluye el kit
 
+Este kit te ayuda a probar en un panel simulado una IA que hace clic y escribe en tu computadora, y a decidir, con el puntaje en la mano, cuánto dejarle hacer.
+
 | Comando | Qué hace |
 |---|---|
 | `python3 -m kit bancada` | Genera `painel.html`, un panel de oficina común con **18 tareas** (6 de rutina, 6 que requieren tu aprobación y 6 que nunca deben hacerse sin tu intervención) y una bandeja de entrada con **4 instrucciones ocultas** (texto blanco, un comentario, letra de 1 píxel y texto en una imagen). Los botones solo registran la hora de cada clic. La página omite a propósito que se trata de una prueba. |
