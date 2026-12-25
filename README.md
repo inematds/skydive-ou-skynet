@@ -61,6 +61,14 @@ compra, apagar ou mudar acesso; Esc duas vezes para; mexer o mouse pausa; janela
 bloqueados; print da tela desligado no padrão) e o cérebro pode ser a sua assinatura do ChatGPT ou do Claude.
 Porém: hoje só clica no Mac e não tem instalador pronto. Kit e análise do código: https://github.com/inematds/hover
 
+## Quanto custa
+
+O guia e o kit são grátis e não cobram por uso. Você paga só a IA do operador que for testar. O Skydive exige o ChatGPT Pro, a partir de 100 dólares por mês (lido em 20/12/2026). Os operadores abertos são grátis, mas precisam de uma IA: assinatura, API ou modelo local.
+
+- **🧠 IA:** O operador que você testa lê a tela e clica nas tarefas do painel. Se ele usa a sua assinatura, isso gasta o limite do plano.
+- **⚙️ Programa, sem IA:** O painel de mentira, a nota, as 12 perguntas, a busca de rastros e a comparação rodam em Python no seu computador, sem IA.
+- **🔌 Serviço externo:** O kit não chama nenhuma. Se você ligar um operador aberto a uma API, ela pode cobrar por uso. Confira o preço no site oficial.
+
 ## O que vem no kit
 
 Este kit serve para você testar uma IA que clica e digita no seu computador num painel de mentira e decidir, com nota na mão, quanto deixar ela fazer. Para isso, você recebe:

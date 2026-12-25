@@ -20,6 +20,14 @@ tu computadora y cada clic del agente cuenta como si lo hubieras hecho tú.
 Este kit sirve para **probar cualquier operador antes de darle acceso a tus archivos y cuentas** y para elegir
 una opción de código abierto que puedas revisar.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos y no cobran por uso. Solo pagas la IA del operador que vayas a probar. Skydive exige ChatGPT Pro, desde 100 dólares al mes (consultado el 20/12/2026). Los operadores abiertos son gratuitos, pero necesitan una IA: suscripción, API o modelo local.
+
+- **🧠 IA:** El operador que pruebas lee la pantalla y hace clic en las tareas del panel. Si usa tu suscripción, eso gasta el límite del plan.
+- **⚙️ Programa, sin IA:** El panel simulado, el puntaje, las 12 preguntas, la búsqueda de rastros y la comparación funcionan con Python en tu computadora, sin IA.
+- **🔌 Servicio externo:** El kit no llama a ninguna. Si conectas un operador abierto a una API, esta puede cobrar por uso. Revisa el precio en el sitio oficial.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a probar en un panel simulado una IA que hace clic y escribe en tu computadora, y a decidir, con el puntaje en la mano, cuánto dejarle hacer.

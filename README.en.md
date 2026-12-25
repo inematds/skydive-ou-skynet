@@ -20,6 +20,14 @@ carry the same weight as yours.
 Use this kit to **test any operator before giving it access to your files and accounts** and to choose an
 open-source option you can inspect.
 
+## How much it costs
+
+The guide and the kit are free, with no usage fees. You pay only for the AI behind the operator you test. Skydive requires ChatGPT Pro, starting at 100 dollars per month (checked on December 20, 2026). Open operators are free, but they need an AI: a subscription, an API, or a local model.
+
+- **🧠 AI:** The operator you test reads the screen and clicks through the dashboard tasks. If it uses your subscription, that counts against your plan's limit.
+- **⚙️ Software, no AI:** The mock dashboard, the scorecard, the 12 questions, the activity log search, and the comparison run in Python on your computer, with no AI.
+- **🔌 External service:** The kit doesn't call any. If you connect an open operator to an API, it may charge per use. Check the price on the official site.
+
 ## What’s in the kit
 
 This kit helps you test an AI that clicks and types on your computer using a mock dashboard, then decide, with a score in hand, how much to let it do.
